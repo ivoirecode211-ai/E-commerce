@@ -1,0 +1,3 @@
+import { Truck, ShieldCheck, Headset, CreditCard } from 'lucide-react'
+const items = [[Truck,'Livraison partout','À Abidjan et à l’intérieur du pays'],[ShieldCheck,'Produits sélectionnés','Une sélection beauté de qualité'],[Headset,'À votre écoute','Une équipe disponible pour vous'],[CreditCard,'Paiement simple','Des moyens de paiement pratiques']]
+export default function Benefits(){return <section className="benefits">{items.map(([Icon,title,desc])=><div className="benefit" key={title}><Icon/><div><b>{title}</b><small>{desc}</small></div></div>)}</section>}
